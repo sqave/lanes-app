@@ -7,7 +7,7 @@ Pre-release builds of [Lanes](https://github.com/lanes-sh/core).
 ### Homebrew (recommended)
 
 ```bash
-brew install sqave/lanes/lanes-stage
+brew install --cask sqave/lanes/lanes-stage
 ```
 
 ### Manual
